@@ -127,7 +127,7 @@ $(document).ready(function() {
 					<div class="card-body">
 						<h1 class="page-title">나에게 맞는 지원, 지금 찾기</h1>
 						<p class="eyebrow">
-							프로필 기반 맞춤 추천으로 필요한 <strong>정책·혜택</strong>만 쏙쏙.
+							프로필 기반 맞춤 추천으로 필요한 <strong>정책·혜택</strong>만 쏙쏙
 						</p>
 					</div>
 				</article>
